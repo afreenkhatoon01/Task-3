@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LaughHub - Your Daily Dose of Jokes</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style4.css">
+</head>
+<body>
+  <header>
+    <h1>JOKE GENERATOR</h1>
+    <p>Click to get a joke </p>
+  </header>
+
+  <main>
+  <section class="joke-section" aria-label="Random joke section">
+    <h2>Get a Random Joke</h2>
+   <button class="joke-button" id="fetch-joke-btn" aria-live="polite" aria-label="Fetch a random joke">Tell Me a Joke</button>
+   <p id="joke-display" class="joke-display" role="alert" aria-atomic="true"></p>
+    </section>
+
+  <section class="carousel-section" aria-label="Joke themed image carousel">
+    <h2></h2>
+   <div class="carousel" role="region" aria-roledescription="carousel" aria-label="Joke images with captions">
+        <div class="carousel-container" id="carousel-container"> 
+    <article class="carousel-item" aria-hidden="false" tabindex="0">
+          <img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=800&q=80" alt="Dog wearing a superhero cape" />
+   <div class="carousel-caption">
+              What do you call a dog magician? A labracadabrador.
+            </div>
+          </article>
+          <article class="carousel-item" aria-hidden="true" tabindex="-1">
+            <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80" alt="Colorful fruits and vegetables in a market" />
+            <div class="carousel-caption">
+              Why did the tomato turn red? Because it saw the salad dressing!
+            </div>
+          </article>
+          <article class="carousel-item" aria-hidden="true" tabindex="-1">
+            <img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=800&q=80" alt="Chicken wearing sunglasses" />
+            <div class="carousel-caption">
+              Why did the chicken join a band? Because it had the drumsticks!
+            </div>
+          </article>
+          <article class="carousel-item" aria-hidden="true" tabindex="-1">
+    <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=800&q=80" alt="Penguin in a tuxedo hosting a tea party" />  <div class="carousel-caption">
+  What do you call a penguin in the UK? Lost.
+  </div>
+   </article>
+   </div>
+   <button class="carousel-button left" aria-label="Previous slide" id="prev-btn">&#10094;</button>
+   <button class="carousel-button right" aria-label="Next slide" id="next-btn">&#10095;</button>
+    </div>
+    </section>
+  </main>
+
+  <footer style="text-align:center; padding:1rem; color:#6b7280; font-size:0.875rem;">
+    &copy; Made by Afreen Khatoon| Built with HTML,CSS & JS
+  </footer>
+
+  <script src="script3.js"></script>
+</body>
+</html>
+

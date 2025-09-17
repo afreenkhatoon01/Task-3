@@ -1,0 +1,228 @@
+  body {
+      font-family: 'Inter', system-ui, Avenir, Helvetica, Arial, sans-serif;
+      background: #afeeee;
+      color: #1f2937;
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+    
+    header{
+     background: #052f3b; 
+      color: white;
+      padding: 1.5rem 1rem;
+      box-shadow: 0 2px 8px rgba(20, 65, 160, 0.3);
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    header h1 {
+      font-weight: 700;
+      font-size: 2.25rem;
+      margin-bottom: 0.25rem;
+      letter-spacing: -0.02em;
+    }
+    header p {
+      font-weight: 500;
+      font-size: 1.125rem;
+      color: #030e1b;
+    }
+    
+    main {
+      flex-grow: 1;
+      max-width: 900px;
+      margin: 2rem auto 3rem;
+      padding: 0 1rem;
+      width: 100%;
+    }
+    .joke-section {
+      background: rgb(50, 87, 89);
+      border-radius: 0.75rem;
+      box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -2px rgb(0 0 0 / 0.05);
+      padding: 2rem;
+      text-align: center;
+      margin-bottom: 3rem;
+      user-select: none;
+    }
+    .joke-section h2 {
+      font-size: 1.75rem;
+      font-weight: 700;
+      margin-bottom: 1rem;
+      color: #030813;
+    }
+    .joke-button {
+      background-color: #05201f;
+      color: white;
+      font-weight: 600;
+      padding: 0.75rem 2rem;
+      border-radius: 0.5rem;
+      border: none;
+      cursor: pointer;
+      font-size: 1.125rem;
+      box-shadow: 0 4px 6px rgba(15, 20, 29, 0.4);
+      transition: background-color 0.3s ease, box-shadow 0.3s ease;
+    }
+    .joke-button:hover,
+    .joke-button:focus {
+      background-color: #6f737e;
+      box-shadow: 0 6px 12px rgba(153, 172, 223, 0.6);
+      outline: none;
+    }
+    .joke-display {
+      margin-top: 1.5rem;
+      font-size: 1.25rem;
+      font-weight: 600;
+      color: #57304e;
+      min-height: 4.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0 1rem;
+      line-height: 1.4;
+      user-select: text;
+    }
+
+    .carousel-section {
+      background: rgb(185, 241, 245);
+      border-radius: 0.75rem;
+      box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -2px rgb(0 0 0 / 0.05);
+      padding: 2rem 1rem 3rem;
+      position: relative;
+      user-select: none;
+    }
+    .carousel-section h2 {
+      font-size: 1.75rem;
+      font-weight: 700;
+      margin-bottom: 1.5rem;
+      color: #111827;
+      text-align: center;
+    }
+    .carousel {
+      position: relative;
+      overflow: hidden;
+      border-radius: 1rem;
+      max-width: 700px;
+      margin: 0 auto;
+      box-shadow: 0 8px 20px rgba(72, 38, 38, 0.1);
+    }
+    .carousel-container {
+      display: flex;
+      transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+      will-change: transform;
+    }
+    .carousel-item {
+      min-width: 100%;
+      height: 420px;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      color: white;
+      text-shadow: 0 0 10px rgba(0,0,0,0.8);
+      padding: 1.5rem 2rem;
+      box-sizing: border-box;
+      background: #111827;
+      border-radius: 1rem;
+      overflow: hidden;
+    }
+    .carousel-item img {
+      position: absolute;
+      top: 0; left: 0; width: 100%; height: 100%;
+      object-fit: cover;
+      filter: brightness(0.5);
+      border-radius: 1rem;
+      z-index: 0;
+      transition: transform 0.3s ease;
+    }
+    .carousel-item:hover img {
+      transform: scale(1.05);
+      filter: brightness(0.65);
+    }
+    .carousel-caption {
+      position: relative;
+      z-index: 1;
+      font-size: 1.25rem;
+      font-weight: 700;
+      max-height: 140px;
+      overflow-y: auto;
+      line-height: 1.4;
+      user-select: text;
+    }
+
+    .carousel-caption::-webkit-scrollbar {
+      width: 6px;
+    }
+    .carousel-caption::-webkit-scrollbar-thumb {
+      background-color: rgba(255 255 255 / 0.3);
+      border-radius: 3px;
+    }
+    .carousel-button {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background-color: rgba(33, 41, 58, 0.8);
+      border: none;
+      color: white;
+      font-size: 2rem;
+      padding: 0.25rem 0.75rem;
+      border-radius: 9999px;
+      cursor: pointer;
+      user-select: none;
+      transition: background-color 0.3s ease;
+      z-index: 10;
+      box-shadow: 0 4px 8px rgba(130, 150, 193, 0.5);
+    }
+    .carousel-button:hover,
+    .carousel-button:focus {
+      background-color: #161922;
+      outline: none;
+      box-shadow: 0 6px 12px rgba(174, 192, 241, 0.7);
+    }
+    .carousel-button.left {
+      left: 1rem;
+    }
+    .carousel-button.right {
+      right: 1rem;
+    }
+  
+    @media (max-width: 768px) {
+      .carousel-item {
+        height: 320px;
+        padding: 1rem 1.5rem;
+      }
+      .carousel-caption {
+        font-size: 1.1rem;
+        max-height: 110px;
+      }
+      .joke-display {
+        font-size: 1.1rem;
+        min-height: 4rem;
+      }
+    }
+    @media (max-width: 480px) {
+      .carousel-item {
+        height: 260px;
+        padding: 0.75rem 1rem;
+      }
+      .carousel-caption {
+        font-size: 1rem;
+        max-height: 90px;
+      }
+      .joke-button {
+        font-size: 1rem;
+        padding: 0.6rem 1.5rem;
+      }
+      .joke-display {
+        font-size: 1rem;
+        min-height: 3.5rem;
+      }
+      .carousel-button {
+        font-size: 1.5rem;
+        padding: 0.2rem 0.5rem;
+      }}
